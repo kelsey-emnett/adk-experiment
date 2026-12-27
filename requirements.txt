@@ -13,7 +13,7 @@ pydantic==2.12.5
 pytest-cov==7.0.0
 pytest==9.0.2
 python-dotenv==1.2.1
-requests==2.32.5
+requests==2.33.0
 ruff==0.14.10
 typing-extensions==4.15.0
 unstructured[pdf,docx]==0.18.21
