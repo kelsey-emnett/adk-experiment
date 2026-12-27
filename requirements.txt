@@ -1,4 +1,4 @@
-google-adk[extensions]==1.21.0
+google-adk[extensions]==1.28.1
 litellm==1.80.5
 PyYAML==6.0.3
 azure-identity==1.25.1
