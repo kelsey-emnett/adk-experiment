@@ -1,5 +1,5 @@
 google-adk[extensions]==1.21.0
-litellm==1.80.5
+litellm==1.109.0
 PyYAML==6.0.3
 azure-identity==1.25.1
 azure-storage-blob==12.27.1
